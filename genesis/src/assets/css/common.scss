@@ -1,28 +1,28 @@
 @charset "utf-8";
 @use 'sass:meta';
-@layer reset, componentUiLow, componentUiMiddle, componentUiHigh, componentCommon, componentPage, utils;
+@layer reset, component-ui-low, component-ui-middle, component-ui-high, component-common, component-page, utils;
 
 @layer reset {
   @include meta.load-css('assets/scss/reset');
 }
 
-@layer componentUiLow {
+@layer component-ui-low {
   @include meta.load-css('assets/scss/components/ui/low');
 }
 
-@layer componentUiMiddle {
+@layer component-ui-middle {
   @include meta.load-css('assets/scss/components/ui/middle');
 }
 
-@layer componentUiHigh {
+@layer component-ui-high {
   @include meta.load-css('assets/scss/components/ui/high');
 }
 
-@layer componentCommon {
+@layer component-common {
   @include meta.load-css('assets/scss/components/common');
 }
 
-@layer componentPage {
+@layer component-page {
   @include meta.load-css('assets/scss/components/pages');
 }
 

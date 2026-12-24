@@ -2,12 +2,14 @@
   "compilerOptions": {
     "target": "esnext",
     "module": "esnext",
+    "strict": false,
     "allowSyntheticDefaultImports": true,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "noErrorTruncation": true,
     "typeRoots": ["node_modules/@types", "src/types"],
+    "types": ["jquery", "slick-carousel", "node"],
     "paths": {
       "~/*": ["./src/*"]
     }

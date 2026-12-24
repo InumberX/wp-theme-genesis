@@ -9,7 +9,7 @@
   --font-main: '游ゴシック Medium', 'Yu Gothic', yugothic, yugothicmedium,
     'Hiragino Kaku Gothic ProN', meiryo, sans-serif;
   // Size
-  --font-size: $font-size;
+  --font-size: #{$font-size};
   // Weight
   // --font-thin: 100;
   // --font-extra-light: 200;
@@ -150,7 +150,6 @@ li {
   padding-inline: 0;
   vertical-align: baseline;
   -webkit-word-wrap: break-word;
-  word-wrap: break-word;
 }
 
 ul,
@@ -163,7 +162,6 @@ span {
   -webkit-overflow-wrap: break-word;
   overflow-wrap: break-word;
   -webkit-word-wrap: break-word;
-  word-wrap: break-word;
 }
 
 audio,
